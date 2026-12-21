@@ -1,6 +1,6 @@
 .{
     .name = .ruby_zig,
-    .version = "4.0.4",
+    .version = "4.0.10",
     .fingerprint = 0x29184c8050ebd3c7,
     .paths = .{
         "build.zig",
@@ -10,8 +10,8 @@
     },
     .dependencies = .{
         .ruby = .{
-            .url = "https://cache.ruby-lang.org/pub/ruby/4.0/ruby-4.0.4.zip",
-            .hash = "N-V-__8AALipAgcdrSf-AVe_2BgQB8lV1tzi8JVG8VmXjE01",
+            .url = "https://cache.ruby-lang.org/pub/ruby/4.0/ruby-4.0.10.zip",
+            .hash = "N-V-__8AAEDmCwd1LOi3rGQQ5Da_U-csBjJ51l2f7NqYO-8E",
         },
     },
 }

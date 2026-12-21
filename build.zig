@@ -4,11 +4,11 @@ const std = @import("std");
 // Bumping these here propagates to verconf.h, rbconfig.rb, install paths,
 // library name, wrapper scripts, and the pkg-config file.
 const ruby_base_name = "ruby";
-const ruby_version = "4.0.4"; // full version (RUBY_VERSION, RUBY_SO_NAME suffix)
+const ruby_version = "4.0.10"; // full version (RUBY_VERSION, RUBY_SO_NAME suffix)
 const ruby_lib_version = "4.0.0"; // RUBY_LIB_VERSION — used for lib/ruby/<ver> paths
 const ruby_api_version = "4.0"; // RUBY_API_VERSION major.minor — used in RUBY_VERSION_NAME
 
-const ruby_so_name = ruby_base_name ++ "-" ++ ruby_version; // "ruby-4.0.4"
+const ruby_so_name = ruby_base_name ++ "-" ++ ruby_version; // "ruby-4.0.10"
 const ruby_version_name = ruby_base_name ++ "-" ++ ruby_api_version; // "ruby-4.0"
 const ruby_header_dir = ruby_base_name ++ "-" ++ ruby_lib_version; // "ruby-4.0.0"
 const ruby_lib_subdir = ruby_base_name ++ "/" ++ ruby_lib_version; // "ruby/4.0.0"
